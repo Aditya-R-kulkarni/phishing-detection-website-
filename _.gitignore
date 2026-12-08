@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.DS_Store
+
+# local data and generated storage
+mini_hdfs/
+*.db
+URL_dataset.csv
+"URL dataset.csv"
+
+# old duplicate model formats
+*.h5
